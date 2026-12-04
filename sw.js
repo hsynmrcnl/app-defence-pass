@@ -1,5 +1,5 @@
-/* App Defense servis işçisi — sürüm 2b1dd4e246e6 (pwa-kur.js üretir; elle düzenleme) */
-const ONBELLEK = "appdefence-2b1dd4e246e6";
+/* App Defense servis işçisi — sürüm b34030e19e87 (pwa-kur.js üretir; elle düzenleme) */
+const ONBELLEK = "appdefence-b34030e19e87";
 const AG_ONCE = ["./", "index.html", "kasa.json", "oyun.bin"];
 const DOSYALAR = AG_ONCE.concat(["manifest.webmanifest", "ikon-180.png", "ikon-192.png", "ikon-512.png", "ikon-maskable-512.png"]);
 self.addEventListener("install", e => { e.waitUntil(caches.open(ONBELLEK).then(c => c.addAll(DOSYALAR)).then(() => self.skipWaiting())); });
